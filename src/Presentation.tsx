@@ -274,7 +274,9 @@ async with Client(transport=mcp) as client:
 /plugin install fastmcp-builder@cronty-plugins
 
 # Usage - guides through creation AND evaluations
-/fastmcp-builder create an MCP server for weather data`}
+/fastmcp-builder create an MCP server for weather data
+/fastmcp-builder write evaulations and help me run them
+`}
           </CodeBlock>
         </section>
 
