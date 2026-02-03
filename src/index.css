@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+/* Critical: Ensure Reveal.js has proper dimensions */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.reveal {
+  height: 100vh !important;
+  width: 100vw !important;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  font-weight: 700;
+  text-transform: none;
+}
+
+.reveal pre {
+  width: 100%;
+  font-size: 0.55em;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  margin: 0 auto;
+}
+
+.reveal pre code {
+  max-height: 600px;
+  padding: 1.5em 2em;
+  border-radius: 12px;
+  background: #0d1117 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+/* Syntax highlighting enhancements */
+.reveal pre code.hljs {
+  background: #0d1117 !important;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-section,
+.hljs-link {
+  color: #ff7b72 !important;
+}
+
+.hljs-string,
+.hljs-title,
+.hljs-name,
+.hljs-type,
+.hljs-attribute,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition,
+.hljs-variable,
+.hljs-template-tag,
+.hljs-template-variable {
+  color: #a5d6ff !important;
+}
+
+.hljs-comment,
+.hljs-quote,
+.hljs-deletion,
+.hljs-meta {
+  color: #8b949e !important;
+}
+
+.hljs-function .hljs-keyword,
+.hljs-class .hljs-keyword {
+  color: #ff7b72 !important;
+}
+
+.hljs-attr,
+.hljs-tag {
+  color: #7ee787 !important;
+}
+
+.hljs-number {
+  color: #79c0ff !important;
+}
+
+.reveal .slide-background {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+/* Custom slide styles */
+.slide-title {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.code-block {
+  background: #1e1e3f;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.highlight-box {
+  background: rgba(102, 126, 234, 0.1);
+  border-left: 4px solid #667eea;
+  padding: 1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.comparison-table {
+  font-size: 0.7em;
+}
+
+.comparison-table th {
+  background: rgba(102, 126, 234, 0.2);
+  padding: 0.5rem 1rem;
+}
+
+.comparison-table td {
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Animation classes */
+.gradient-text {
+  background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient 3s ease infinite;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Diagram styles */
+.diagram-box {
+  font-family: 'Fira Code', 'Monaco', monospace;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: left;
+  background: #0d1117;
+  padding: 20px 28px;
+  border-radius: 12px;
+  white-space: pre;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  color: #e6edf3;
+}
