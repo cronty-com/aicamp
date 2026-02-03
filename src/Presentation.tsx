@@ -4,6 +4,7 @@ import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import 'reveal.js/dist/reveal.css';
 import 'reveal.js/dist/theme/night.css';
+import qrCode from '/qrcode.png';
 
 const codeStyle = {
   ...vscDarkPlus,
@@ -434,7 +435,7 @@ async with Client(transport=mcp) as client:
               </p>
             </div>
             <img
-              src="/qrcode.png"
+              src={qrCode}
               alt="LinkedIn QR Code"
               className="w-56 h-56 bg-white p-2 rounded-lg"
             />
